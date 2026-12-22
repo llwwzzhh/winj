@@ -2,9 +2,9 @@
  "schema": 1,
  "app": "relistand",
  "appName": "芯标通 ReliStand",
- "dataVersion": "2026.12.22",
- "updated": "2026-12-22",
- "builtAt": "2026-12-22T04:20:48Z",
+ "dataVersion": "2026.12.29",
+ "updated": "2026-12-29",
+ "builtAt": "2026-12-22T04:25:00Z",
  "count": 173,
  "counts": {
   "total": 173,
@@ -21,11 +21,10 @@
   "downloadable": 57
  },
  "catalog": "catalog.json",
- "catalogSize": 409547,
- "catalogSha256": "79d485987a9354faa20f3f298444c9c72bde792da9e9b2edc0298d8280e80642",
+ "catalogSize": 409473,
+ "catalogSha256": "8b5bed5bbe5a478b0a8e6fd8cea7484f1912bd136802c162ea0dc56812026bb6",
  "minAppVersion": "1.1.0",
  "notes": [
-  "首次启用在线目录更新通道：收录 173 部标准 / 规范索引，其中 57 部可在 App 内直接下载 PDF。",
-  "后续标准增补、换版、状态与链接变化，将通过本通道推送到已安装的 App，无需重装。"
+  "临时验证版本：用于验证“App 启动 → GitHub 通道 → 下载 catalog.json → 校验 → 热更新”的真实链路，随后会恢复为正式版本。"
  ]
 }
