@@ -4,7 +4,7 @@
  "appName": "芯标通 ReliStand",
  "dataVersion": "2026.12.22",
  "updated": "2026-12-22",
- "builtAt": "2026-12-22T04:28:55Z",
+ "builtAt": "2026-12-22T06:01:46Z",
  "count": 173,
  "counts": {
   "total": 173,
@@ -22,7 +22,7 @@
  },
  "catalog": "catalog.json",
  "catalogSize": 409547,
- "catalogSha256": "79d485987a9354faa20f3f298444c9c72bde792da9e9b2edc0298d8280e80642",
+ "catalogSha256": "640573732eaeeb7291a6e6f3276fa62fb37045d21323cc9d8c50fae6605ec622",
  "minAppVersion": "1.1.0",
  "notes": [
   "首次启用在线目录更新通道：收录 173 部标准 / 规范索引，其中 57 部可在 App 内直接下载 PDF。",
