@@ -2,31 +2,33 @@
  "schema": 1,
  "app": "relistand",
  "appName": "芯标通 ReliStand",
- "dataVersion": "2026.12.22.1",
- "updated": "2026-12-22",
- "builtAt": "2026-12-22T06:51:16Z",
- "count": 173,
+ "dataVersion": "2026.12.24",
+ "updated": "2026-12-24",
+ "builtAt": "2026-12-24T07:57:36Z",
+ "count": 182,
  "counts": {
-  "total": 173,
+  "total": 182,
   "byOrg": {
    "AEC": 37,
    "JEDEC": 42,
    "GB": 48,
    "JJG": 22,
-   "MIL": 11,
+   "MIL": 13,
    "IEC": 10,
    "ASTM": 2,
-   "UL": 1
+   "UL": 1,
+   "NASA": 1,
+   "ECSS": 6
   },
-  "downloadable": 57
+  "downloadable": 66
  },
  "catalog": "catalog.json",
- "catalogSize": 408492,
- "catalogSha256": "ab076ef68263cc0de17a8646577b3a041741be9053384e8dc8aa194e5e9b565d",
- "minAppVersion": "1.1.0",
+ "catalogSize": 442717,
+ "catalogSha256": "e85279771da2c88adc58b545c150cab51fca6540e726b7e2a1a3dcd52ab1d1d4",
+ "minAppVersion": "1.1.3",
  "notes": [
-  "修复 JEDEC 官方直达链接：42 部 JEDEC 标准的官方入口改为逐条核对可访问的 jedec.org 文档页；旧检索链接被 Cloudflare 拦截打不开，已弃用。",
-  "收录 173 部标准 / 规范索引，其中 57 部可在 App 内直接下载 PDF。",
-  "后续标准增补、换版、状态与链接变化，将通过本通道推送到已安装的 App，无需重装。"
+  "新增 9 部可直接下载的官方 PDF：NASA EEE-INST-002、ECSS 6 部（EEE 元器件 / 商用器件 / 降额 / 抗辐射 / 试验 / 延寿）、MIL-STD-1580C 破坏性物理分析（DPA）、MIL-PRF-19500P 半导体器件通用规范。",
+  "新增「标准渠道大全」：24 个官方 / 免费 / 在线阅读 / 官方购买 / 检索平台，支持输入标准号一次生成多平台检索入口；新增「航天与高可靠 · NASA / ECSS」专题包。",
+  "标准库共 182 部，其中 66 部可在 App 内直接下载 PDF。"
  ]
 }
