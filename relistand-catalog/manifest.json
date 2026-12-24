@@ -2,12 +2,12 @@
  "schema": 1,
  "app": "relistand",
  "appName": "芯标通 ReliStand",
- "dataVersion": "2026.12.24",
+ "dataVersion": "2026.12.24.1",
  "updated": "2026-12-24",
- "builtAt": "2026-12-24T07:57:36Z",
- "count": 182,
+ "builtAt": "2026-12-24T08:44:24Z",
+ "count": 188,
  "counts": {
-  "total": 182,
+  "total": 188,
   "byOrg": {
    "AEC": 37,
    "JEDEC": 42,
@@ -18,17 +18,18 @@
    "ASTM": 2,
    "UL": 1,
    "NASA": 1,
-   "ECSS": 6
+   "ECSS": 6,
+   "ETSI": 6
   },
-  "downloadable": 66
+  "downloadable": 72
  },
  "catalog": "catalog.json",
- "catalogSize": 442717,
- "catalogSha256": "e85279771da2c88adc58b545c150cab51fca6540e726b7e2a1a3dcd52ab1d1d4",
- "minAppVersion": "1.1.3",
+ "catalogSize": 464947,
+ "catalogSha256": "7e616fd0520f137ac1706b1dd2b4ee12c2f569833fc19cd58ec4e71ae4e14ca8",
+ "minAppVersion": "1.1.4",
  "notes": [
-  "新增 9 部可直接下载的官方 PDF：NASA EEE-INST-002、ECSS 6 部（EEE 元器件 / 商用器件 / 降额 / 抗辐射 / 试验 / 延寿）、MIL-STD-1580C 破坏性物理分析（DPA）、MIL-PRF-19500P 半导体器件通用规范。",
-  "新增「标准渠道大全」：24 个官方 / 免费 / 在线阅读 / 官方购买 / 检索平台，支持输入标准号一次生成多平台检索入口；新增「航天与高可靠 · NASA / ECSS」专题包。",
-  "标准库共 182 部，其中 66 部可在 App 内直接下载 PDF。"
+  "新增 6 部 ETSI EN 300 019 环境条件与环境试验标准（储存 / 运输 / 固定使用分类与试验规范，全部为 ETSI 官网无加密 PDF，可直接在 App 内下载阅读）。",
+  "「标准渠道大全」新增 7 个免费/在线阅读渠道：国家标准外文版（英文免费下载）、ETSI 标准库（免费 PDF）、IEEE GET 免费标准计划、IEEE 802 免费标准、USB-IF 规范文档、ITU-R 建议书、ANSI IBR 免费在线阅读库（可在线读部分 IEC/ISO/UL 标准）。渠道总数达 31 个（免费直下 15 个），全网找标准支持 10 个平台检索入口 + GitHub。",
+  "标准库共 188 部，其中 72 部可在 App 内直接下载 PDF。"
  ]
 }
